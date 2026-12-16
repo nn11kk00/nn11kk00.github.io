@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nn11kk00.github.io/sitemap.xml
+

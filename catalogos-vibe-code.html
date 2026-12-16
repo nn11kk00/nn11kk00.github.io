@@ -1,113 +1,162 @@
 <!doctype html>
 <html lang="es">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Catalogo Vibe-Coding | Nicolas Capdevielle</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #080b16;
-      --panel: #11182a;
-      --line: #2bdfd1;
-      --pink: #ff5c8a;
-      --gold: #ffd166;
-      --text: #eef5ff;
-      --muted: #a8b8ca;
+  <title>Catálogo de Proyectos Vibe-Coding | Nicolás Capdevielle</title>
+  <meta name="description"
+    content="Catálogo de prototipos y proyectos web creados por Nicolás Capdevielle explorando desarrollo web, automatización e Inteligencia Artificial.">
+  <meta name="author" content="Nicolás Capdevielle">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://nn11kk00.github.io/catalogos-vibe-code.html">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%235eead4' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%235eead4' font-family='system-ui,sans-serif' font-size='26' font-weight='700'%3ENC%3C/text%3E%3C/svg%3E">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Nicolás Capdevielle — Portafolio Profesional">
+  <meta property="og:title" content="Catálogo de Proyectos Vibe-Coding | Nicolás Capdevielle">
+  <meta property="og:description"
+    content="Prototipos web y proyectos personales desarrollados explorando herramientas digitales e Inteligencia Artificial.">
+  <meta property="og:url" content="https://nn11kk00.github.io/catalogos-vibe-code.html">
+  <meta property="og:image" content="https://nn11kk00.github.io/img/RNico.png">
+  <meta property="og:image:alt" content="Nicolás Capdevielle — Catálogo de proyectos">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Catálogo de Proyectos Vibe-Coding | Nicolás Capdevielle">
+  <meta name="twitter:description"
+    content="Prototipos web y proyectos personales desarrollados explorando herramientas digitales e Inteligencia Artificial.">
+  <meta name="twitter:image" content="https://nn11kk00.github.io/img/RNico.png">
+
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Datos estructurados Schema.org -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "url": "https://nn11kk00.github.io/catalogos-vibe-code.html",
+      "name": "Catálogo de Proyectos Vibe-Coding",
+      "description": "Espacio complementario con prototipos y proyectos web creados explorando herramientas digitales e Inteligencia Artificial.",
+      "inLanguage": "es-AR",
+      "author": {
+        "@type": "Person",
+        "name": "Nicolás Capdevielle",
+        "url": "https://nn11kk00.github.io/",
+        "sameAs": [
+          "https://www.linkedin.com/in/nicocv",
+          "https://github.com/nn11kk00"
+        ]
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Portafolio",
+            "item": "https://nn11kk00.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Proyectos Vibe-Coding",
+            "item": "https://nn11kk00.github.io/catalogos-vibe-code.html"
+          }
+        ]
+      }
     }
+  </script>
 
-    * { box-sizing: border-box; }
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7PMD7T075E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
 
-    body {
-      min-width: 320px;
-      min-height: 100vh;
-      margin: 0;
-      color: var(--text);
-      font-family: "Space Mono", monospace;
-      background:
-        linear-gradient(rgba(43, 223, 209, .035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(43, 223, 209, .035) 1px, transparent 1px),
-        radial-gradient(circle at 85% 5%, rgba(255, 92, 138, .16), transparent 30%),
-        linear-gradient(135deg, #080b16, #11152a 55%, #1a1024);
-      background-size: 32px 32px, 32px 32px, auto, auto;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      background: repeating-linear-gradient(to bottom, rgba(255,255,255,.035), rgba(255,255,255,.035) 1px, transparent 1px, transparent 4px);
-    }
-
-    header, main, footer { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
-    header { padding: 2rem 0 1rem; }
-
-    nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
-    .brand { color: var(--gold); font: 12px "Press Start 2P", monospace; letter-spacing: .08em; }
-    nav a, .back { color: var(--line); text-decoration: none; font-weight: 700; }
-    nav a:hover, .back:hover { color: var(--gold); }
-
-    main { padding: 4rem 0 3rem; }
-    .eyebrow { color: var(--line); font: 10px "Press Start 2P", monospace; letter-spacing: .1em; }
-    h1 { max-width: 780px; margin: 1.4rem 0 1rem; color: var(--gold); font: clamp(1.35rem, 4vw, 2.8rem)/1.45 "Press Start 2P", monospace; text-shadow: 4px 4px 0 rgba(255, 92, 138, .55); }
-    .intro { max-width: 650px; margin-bottom: 3rem; color: var(--muted); line-height: 1.8; }
-
-    .catalog { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-    .project { min-height: 260px; padding: 1.25rem; color: var(--text); text-decoration: none; border: 1px solid rgba(43, 223, 209, .4); background: linear-gradient(160deg, rgba(17,24,42,.95), rgba(16,14,35,.95)); box-shadow: 6px 6px 0 rgba(43, 223, 209, .12); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-    .project:hover { transform: translateY(-5px); border-color: var(--gold); box-shadow: 6px 6px 0 rgba(255, 92, 138, .7); }
-    .project--empty { opacity: .65; border-style: dashed; }
-    .project__number { color: var(--pink); font-size: .8rem; }
-    .project h2 { margin: 2.5rem 0 .8rem; color: var(--gold); font: 1rem/1.7 "Press Start 2P", monospace; }
-    .project p { margin: 0; color: var(--muted); line-height: 1.7; }
-    .project__tag { display: inline-block; margin-top: 1.5rem; padding: .45rem .6rem; color: var(--bg); background: var(--line); font-size: .75rem; font-weight: 700; }
-    footer { padding-bottom: 2rem; }
-    .back { display: inline-block; padding: .8rem 1rem; border: 1px solid var(--line); font-size: .8rem; }
-
-    @media (max-width: 760px) {
-      main { padding-top: 3rem; }
-      .catalog { grid-template-columns: 1fr; }
-      .project { min-height: 210px; }
-      .project h2 { margin-top: 1.8rem; }
-    }
-  </style>
+    gtag('config', 'G-7PMD7T075E');
+  </script>
 </head>
+
 <body>
-  <header>
-    <nav>
-      <div class="brand">NC-95 // VIBE LAB</div>
-      <a href="index.html">&lt; Volver al portfolio</a>
-    </nav>
-  </header>
-  <main>
-    <div class="eyebrow">Catalogo de experimentos y proyectos</div>
-    <h1>Proyectos Vibe-Coding</h1>
-    <p class="intro">Un espacio para reunir proyectos creados explorando ideas, herramientas digitales e Inteligencia Artificial como parte del proceso de desarrollo.</p>
-    <section class="catalog" aria-label="Proyectos Vibe-Coding">
-      <a class="project" href="mini-juegos/index.html">
-        <div class="project__number">01 // ACTIVO</div>
-        <h2>Mini Juegos</h2>
-        <p>Una pequena sala arcade con juegos web para jugar, experimentar y seguir agregando ideas.</p>
-        <span class="project__tag">Entrar al proyecto</span>
+  <div class="spotlight" aria-hidden="true"></div>
+  <a class="skip-link visually-hidden" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <div class="archive-shell">
+    <header>
+      <a class="back-link" href="index.html">
+        <span class="arrow" aria-hidden="true">←</span>
+        Nicolás Capdevielle
       </a>
-      <article class="project project--empty">
-        <div class="project__number">02 // PROXIMAMENTE</div>
-        <h2>Nuevo proyecto</h2>
-        <p>Proximo experimento Vibe-Coding.</p>
-        <span class="project__tag">En desarrollo</span>
-      </article>
-      <article class="project project--empty">
-        <div class="project__number">03 // PROXIMAMENTE</div>
-        <h2>Nuevo proyecto</h2>
-        <p>Un nuevo espacio para convertir una idea en algo navegable.</p>
-        <span class="project__tag">En desarrollo</span>
-      </article>
-    </section>
-  </main>
-  <footer>
-    <a class="back" href="index.html">&lt; Volver al portfolio</a>
-  </footer>
+      <h1 class="archive-title">Proyectos Vibe-Coding</h1>
+      <p class="archive-intro">
+        Espacio complementario al portafolio profesional donde reúno prototipos web e ideas prácticas creadas
+        explorando desarrollo front-end, lógica de programación y herramientas de Inteligencia Artificial.
+      </p>
+    </header>
+
+    <main id="contenido-principal">
+      <section class="archive-grid" aria-label="Listado de proyectos Vibe-Coding">
+        <a class="archive-card" href="mini-juegos/index.html">
+          <div>
+            <div class="archive-card__top">
+              <span class="archive-card__num">01</span>
+              <span class="status-pill status-pill--pass">Activo</span>
+            </div>
+            <h2>Mini Juegos Web</h2>
+            <p>
+              Colección de juegos interactivos en navegador (ajedrez, arkanoid y ta-te-ti) desarrollados para practicar
+              lógica, manejo de estado e interfaces interactivas.
+            </p>
+          </div>
+          <span class="archive-card__cta">Abrir proyecto ↗</span>
+        </a>
+
+        <article class="archive-card archive-card--upcoming">
+          <div>
+            <div class="archive-card__top">
+              <span class="archive-card__num">02</span>
+              <span class="status-pill status-pill--issue">Próximamente</span>
+            </div>
+            <h2>Nuevo proyecto</h2>
+            <p>
+              Próximo experimento de prototipado web enfocado en utilidades prácticas y validación rápida de ideas.
+            </p>
+          </div>
+          <span class="archive-card__cta archive-card__cta--muted">En desarrollo</span>
+        </article>
+
+        <article class="archive-card archive-card--upcoming">
+          <div>
+            <div class="archive-card__top">
+              <span class="archive-card__num">03</span>
+              <span class="status-pill status-pill--issue">Próximamente</span>
+            </div>
+            <h2>Nuevo proyecto</h2>
+            <p>
+              Espacio reservado para convertir una nueva idea funcional en una herramienta navegable.
+            </p>
+          </div>
+          <span class="archive-card__cta archive-card__cta--muted">En desarrollo</span>
+        </article>
+      </section>
+    </main>
+
+    <footer class="colophon archive-footer">
+      <p>
+        ¿Buscás el perfil profesional principal? Volvé al <a href="index.html">portafolio</a> o escribime directamente
+        por <a href="https://www.linkedin.com/in/nicocv" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+      </p>
+      <p class="colophon-meta">Nicolás Capdevielle · Campana / CABA, Buenos Aires, Argentina</p>
+    </footer>
+  </div>
+
+  <script src="js/main.js" defer></script>
 </body>
+
 </html>
